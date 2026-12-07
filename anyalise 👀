@@ -1,0 +1,434 @@
+#header {
+  background-image: url("https://raw.githubusercontent.com/beydoja/imagens-gifs-skins-ao3/refs/heads/main/EA6AD853-A108-4CEF-AAE2-B11F8D15AE0A.gif");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  min-height: 160px;
+  box-shadow: 0 0 4px #000;
+  position: relative;
+}
+
+#header .primary {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 0;
+  background: #100B0F;
+}
+
+#header .heading {
+  height: 15em;
+  margin-left: 0;
+  position: relative;
+  left: -40px;
+}
+
+#header .logo,
+#header .heading sup {
+  visibility: hidden;
+}
+
+#header .heading a {
+  color: #D98B91;
+  margin-left: 0;
+}
+
+#header .secondary {
+  background: #261319 !important;
+}
+
+#outer.wrapper {
+  background: #09090B;
+  background-image: url("https://raw.githubusercontent.com/beydoja/imagens-gifs-skins-ao3/refs/heads/main/93BA0804-9916-49F2-906C-B59CC4D5C347.gif");
+  background-size: 100% auto;
+  background-repeat: repeat-y;
+  background-position: center top;
+  color: #E8D6D1;
+}
+
+#inner.wrapper {
+  margin: 0em 4%;
+}
+
+#main,
+#inner.wrapper,
+.listbox .index,
+.work.own,
+.thread .even {
+  background: #211519;
+}
+
+#main .heading {
+  color: #D98B91 !important;
+}
+
+#main a {
+  color: #E8D6D1;
+}
+
+#main a:hover {
+  background: #100B0F;
+  color: #E5A0A2;
+}
+
+.heading,
+.group .heading,
+#header a:visited,
+#header .primary .open a,
+#header .primary .dropdown:hover a,
+#header .primary .dropdown a:focus,
+#header #search input:focus,
+#header #search input:hover,
+#dashboard a,
+#dashboard span,
+#dashboard .current,
+.filters dt a:hover {
+  color: #D98B91;
+}
+
+.blurb h4 a:visited {
+  color: #A86B75 !important;
+}
+
+#greeting a.dropdown-toggle,
+#header .actions a {
+  color: #D98B91 !important;
+}
+
+#greeting .menu,
+#header .dropdown .menu,
+#header .dropdown:hover a,
+#header .actions a:hover,
+#header .actions a:focus,
+#header .open a,
+#header .menu,
+#small_login,
+.dropdown {
+  background: #100B0F;
+}
+
+#dashboard {
+  border: none !important;
+}
+
+#dashboard,
+#dashboard .primary,
+#dashboard .navigation {
+  border-top: none !important;
+  border-bottom: none !important;
+  box-shadow: none !important;
+}
+
+#dashboard a {
+  color: #D98B91;
+}
+
+#dashboard a:hover {
+  background: #211519;
+  color: #E5A0A2 !important;
+}
+
+#dashboard .current,
+.current {
+  background: #100B0F !important;
+  color: #D98B91 !important;
+  border-radius: 5px;
+}
+
+#header #search .text,
+.search [role="tooltip"],
+form.search input[type=text],
+form.search input[type=submit],
+.autocomplete div.dropdown ul {
+  background: #100B0F !important;
+  color: #E8D6D1 !important;
+  border: 1px solid #93434F;
+}
+
+#header #search .text {
+  width: 7em;
+}
+
+#header form.search input[type="submit"] {
+  display: none !important;
+}
+
+span.submit.actions input.button {
+  display: none;
+}
+
+.notice,
+.comment_notice,
+.kudos_notice,
+ul.notes,
+.caution,
+.error,
+.comment_error,
+.kudos_error,
+.alert.flash,
+.comment {
+  color: #E8D6D1;
+  background: #100B0F;
+  border: none;
+}
+
+.notice a,
+.comment_notice a,
+.kudos_notice a,
+ul.notes a,
+.caution a,
+.error a,
+.comment_error a,
+.kudos_error a,
+.alert.flash a {
+  color: #D98B91;
+  font-weight: bold;
+}
+
+.splash .module h3 {
+  color: #D98B91;
+  border-bottom: 2px solid #93434F;
+}
+
+.splash .favorite li:nth-of-type(2n+1) a,
+.splash .favorite li:nth-of-type(2n+2) a {
+  color: #D98B91;
+  font-weight: bold;
+  font-variant: small-caps;
+  font-size: 110%;
+  background: #100B0F;
+}
+
+.splash .favorite li:nth-of-type(2n+1) a:hover,
+.splash .favorite li:nth-of-type(2n+2) a:hover {
+  color: #100B0F;
+  font-weight: bold;
+  font-variant: small-caps;
+  background: #D98B91;
+}
+
+.actions a,
+.actions a:focus,
+.actions input:focus,
+.action:focus,
+.actions button,
+.actions li input,
+.actions li input[type="submit"],
+input[type="submit"],
+.actions li label,
+ul.navigation.actions li a,
+.action:link,
+.actions a:link {
+  background: #211519;
+  border: 1px solid #93434F;
+  color: #E8D6D1;
+  border-radius: 5px;
+}
+
+form dl,
+fieldset,
+fieldset fieldset,
+fieldset fieldset fieldset,
+fieldset fieldset dl dl,
+dd.hideme,
+form blockquote.userstuff,
+input,
+select,
+select:focus,
+textarea,
+span.symbol.question,
+.own {
+  background: #100B0F !important;
+  color: #E8D6D1 !important;
+  border: 1px solid #93434F;
+}
+
+.autocomplete li.added,
+.post .meta dd ul li.added,
+label,
+label.required {
+  color: #E8D6D1;
+}
+
+span.delete {
+  background: #100B0F;
+}
+
+span.delete a {
+  color: #E8D6D1;
+  font-weight: bold;
+}
+
+.delete a,
+span.delete {
+  box-shadow: -1px -1px 2px rgba(255,255,255,.25);
+}
+
+.ui-sortable li,
+.dynamic form,
+div.dynamic {
+  background: #100B0F;
+  border: 1px solid #93434F;
+}
+
+form.verbose legend,
+.verbose form legend {
+  background: #100B0F;
+  color: #E8D6D1;
+}
+
+li.blurb {
+  border: 1px solid #93434F;
+}
+
+.draft {
+  background: #100B0F;
+  color: #E8D6D1;
+}
+
+#header h2,
+.draft .wrapper {
+  background: #100B0F;
+  border: 1px solid #93434F;
+}
+
+.listbox,
+fieldset fieldset.listbox,
+.group.listbox,
+.group.listbox .index,
+.dashboard fieldset fieldset.listbox .index {
+  background: #100B0F;
+}
+
+.statistics .index li:nth-of-type(2n) {
+  background: #100B0F;
+}
+
+.reading h4.viewed,
+dl.index dd,
+table,
+th,
+dt.child {
+  background: #100B0F;
+}
+
+dl.meta {
+  border: 1px solid #93434F;
+}
+
+.relationships .tag,
+.work .relationships a.tag,
+dd.relationship.tags a {
+  background: none;
+  color: #D98B91 !important;
+  font-weight: bold;
+}
+
+h4.heading.byline {
+  background: #100B0F;
+  color: #E8D6D1;
+}
+
+.filtering .filters #leave_filters {
+  background: #100B0F;
+  color: #E8D6D1;
+}
+
+.filters .expander {
+  color: #D98B91 !important;
+  font-weight: bold;
+}
+
+#modal,
+span.replied {
+  background: #100B0F;
+  color: #E8D6D1;
+  border: 2px solid #93434F;
+}
+
+.thread .even {
+  background: #211519;
+}
+
+.unread {
+  background: #100B0F;
+}
+
+span.unread {
+  background: #100B0F;
+  color: #E8D6D1;
+}
+
+#footer {
+  background: #09090B;
+  color: #E8D6D1;
+  border-top: 3px solid #93434F;
+}
+
+#footer a,
+#footer .heading {
+  color: #D98B91;
+}
+
+#stat_chart svg {
+  filter: invert(45%) sepia(25%) saturate(800%) hue-rotate(300deg) brightness(95%);
+}
+
+#greeting img.icon {
+  display: none;
+}
+
+.javascript {
+  background: #211519;
+}
+
+body,
+.group,
+.group .group,
+.region,
+.flash,
+fieldset,
+fieldset fieldset ul,
+form dl,
+textarea,
+#main .verbose legend,
+.verbose fieldset,
+.notice,
+ul.notes,
+input,
+textarea,
+table,
+th,
+td:hover,
+tr:hover,
+.symbol .question:hover,
+#modal,
+.ui-sortable li,
+.required .autocomplete,
+.autocomplete .notice,
+.system .intro,
+.comment_error,
+.kudos_error,
+div.dynamic,
+.dynamic form,
+#ui-datepicker-div,
+.ui-datepicker table,
+.annotation {
+  box-shadow: none;
+}
+
+.dashboard > .group {
+  border: none;
+}
+
+.dashboard .group .group {
+  border: 1px solid #93434F !important;
+}
+
+::selection {
+  background: #93434F;
+  color: #100B0F;
+}
