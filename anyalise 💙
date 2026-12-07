@@ -1,0 +1,442 @@
+#header {
+  background-image: url("https://raw.githubusercontent.com/beydoja/imagens-gifs-skins-ao3/refs/heads/main/IMG_7418.gif");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  min-height: 160px;
+  box-shadow: 0 0 4px #000;
+  position: relative;
+}
+
+#header .primary {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 0;
+  background: #071923;
+}
+
+#header .heading {
+  height: 15em;
+  margin-left: 0;
+  position: relative;
+  left: -40px;
+}
+
+#header .logo,
+#header .heading sup {
+  visibility: hidden;
+}
+
+#header .heading a {
+  color: #9EDDE3;
+  margin-left: 0;
+}
+
+#header .secondary {
+  background: #0B2028 !important;
+}
+
+#outer.wrapper {
+  background: #03090D;
+  background-image: url("https://raw.githubusercontent.com/beydoja/imagens-gifs-skins-ao3/refs/heads/main/600D5F38-DDB6-4F1F-AE76-261E402F2F2E.gif");
+  background-size: 100% auto;
+  background-repeat: repeat-y;
+  background-position: center top;
+  color: #D8E5E8;
+}
+
+#inner.wrapper {
+  margin: 0em 4%;
+}
+
+#main,
+#inner.wrapper,
+.listbox .index,
+.work.own,
+.thread .even {
+  background: #0B2028;
+}
+
+#main .heading {
+  color: #9EDDE3 !important;
+}
+
+#main a {
+  color: #D8E5E8;
+}
+
+#main a:hover {
+  background: #071923;
+  color: #39B5C7;
+}
+
+.heading,
+.group .heading,
+#header a:visited,
+#header .primary .open a,
+#header .primary .dropdown:hover a,
+#header .primary .dropdown a:focus,
+#header #search input:focus,
+#header #search input:hover,
+#dashboard a,
+#dashboard span,
+#dashboard .current,
+.filters dt a:hover {
+  color: #9EDDE3;
+}
+
+.blurb h4 a:visited {
+  color: #B7A6B7 !important;
+}
+
+#greeting a.dropdown-toggle,
+#header .actions a {
+  color: #9EDDE3 !important;
+}
+
+#greeting .menu,
+#header .dropdown .menu,
+#header .dropdown:hover a,
+#header .actions a:hover,
+#header .actions a:focus,
+#header .open a,
+#header .menu,
+#small_login,
+.dropdown {
+  background: #071923;
+}
+
+#dashboard {
+  border: none !important;
+}
+
+#dashboard,
+#dashboard .primary,
+#dashboard .navigation {
+  border-top: none !important;
+  border-bottom: none !important;
+  box-shadow: none !important;
+}
+
+#dashboard a {
+  color: #9EDDE3;
+}
+
+#dashboard a:hover {
+  background: #0B2028;
+  color: #39B5C7 !important;
+}
+
+#dashboard .current,
+.current {
+  background: #071923 !important;
+  color: #9EDDE3 !important;
+  border-radius: 5px;
+}
+
+#header #search .text,
+.search [role="tooltip"],
+form.search input[type=text],
+form.search input[type=submit],
+.autocomplete div.dropdown ul {
+  background: #071923 !important;
+  color: #D8E5E8 !important;
+  border: 1px solid #176477;
+}
+
+#header #search .text {
+  width: 7em;
+}
+
+#header form.search input[type="submit"] {
+  display: none !important;
+}
+
+span.submit.actions input.button {
+  display: none;
+}
+
+.notice,
+.comment_notice,
+.kudos_notice,
+ul.notes,
+.caution,
+.error,
+.comment_error,
+.kudos_error,
+.alert.flash,
+.comment {
+  color: #D8E5E8;
+  background: #071923;
+  border: none;
+}
+
+.notice a,
+.comment_notice a,
+.kudos_notice a,
+ul.notes a,
+.caution a,
+.error a,
+.comment_error a,
+.kudos_error a,
+.alert.flash a {
+  color: #9EDDE3;
+  font-weight: bold;
+}
+
+.splash .module h3 {
+  color: #9EDDE3;
+  border-bottom: 2px solid #176477;
+}
+
+.splash .favorite li:nth-of-type(2n+1) a,
+.splash .favorite li:nth-of-type(2n+2) a {
+  color: #9EDDE3;
+  font-weight: bold;
+  font-variant: small-caps;
+  font-size: 110%;
+  background: #071923;
+}
+
+.splash .favorite li:nth-of-type(2n+1) a:hover,
+.splash .favorite li:nth-of-type(2n+2) a:hover {
+  color: #071923;
+  font-weight: bold;
+  font-variant: small-caps;
+  background: #9EDDE3;
+}
+
+.actions a,
+.actions a:focus,
+.actions input:focus,
+.action:focus,
+.actions button,
+.actions li input,
+.actions li input[type="submit"],
+input[type="submit"],
+.actions li label,
+ul.navigation.actions li a,
+.action:link,
+.actions a:link {
+  background: #0B2028;
+  border: 1px solid #176477;
+  color: #D8E5E8;
+  border-radius: 5px;
+}
+
+form dl,
+fieldset,
+fieldset fieldset,
+fieldset fieldset fieldset,
+fieldset fieldset dl dl,
+dd.hideme,
+form blockquote.userstuff,
+input,
+select,
+select:focus,
+textarea,
+span.symbol.question,
+.own {
+  background: #071923 !important;
+  color: #D8E5E8 !important;
+  border: 1px solid #176477;
+}
+
+.autocomplete li.added,
+.post .meta dd ul li.added,
+label,
+label.required {
+  color: #D8E5E8;
+}
+
+span.delete {
+  background: #071923;
+}
+
+span.delete a {
+  color: #D8E5E8;
+  font-weight: bold;
+}
+
+.delete a,
+span.delete {
+  box-shadow: -1px -1px 2px rgba(255,255,255,.25);
+}
+
+.ui-sortable li,
+.dynamic form,
+div.dynamic {
+  background: #071923;
+  border: 1px solid #176477;
+}
+
+form.verbose legend,
+.verbose form legend {
+  background: #071923;
+  color: #D8E5E8;
+}
+
+li.blurb {
+  border: 1px solid #176477;
+}
+
+.draft {
+  background: #071923;
+  color: #D8E5E8;
+}
+
+#header h2,
+.draft .wrapper {
+  background: #071923;
+  border: 1px solid #176477;
+}
+
+.listbox,
+fieldset fieldset.listbox,
+.group.listbox,
+.group.listbox .index,
+.dashboard fieldset fieldset.listbox .index {
+  background: #071923;
+}
+
+.statistics .index li:nth-of-type(2n) {
+  background: #071923;
+}
+
+.reading h4.viewed,
+dl.index dd,
+table,
+th,
+dt.child {
+  background: #071923;
+}
+
+dl.meta {
+  border: 1px solid #176477;
+}
+
+.relationships .tag,
+.work .relationships a.tag,
+dd.relationship.tags a {
+  background: none;
+  color: #9EDDE3 !important;
+  font-weight: bold;
+}
+
+h4.heading.byline {
+  background: #071923;
+  color: #D8E5E8;
+}
+
+.filtering .filters #leave_filters {
+  background: #071923;
+  color: #D8E5E8;
+}
+
+.filters .expander {
+  color: #9EDDE3 !important;
+  font-weight: bold;
+}
+
+#modal,
+span.replied {
+  background: #071923;
+  color: #D8E5E8;
+  border: 2px solid #176477;
+}
+
+.thread .even {
+  background: #0B2028;
+}
+
+.unread {
+  background: #071923;
+}
+
+span.unread {
+  background: #071923;
+  color: #D8E5E8;
+}
+
+#footer {
+  background: #03090D;
+  color: #D8E5E8;
+  border-top: 3px solid #176477;
+}
+
+#footer a,
+#footer .heading {
+  color: #9EDDE3;
+}
+
+#stat_chart svg {
+  filter: invert(75%) sepia(25%) saturate(550%) hue-rotate(145deg) brightness(95%);
+}
+
+#greeting img.icon {
+  display: none;
+}
+
+.javascript {
+  background: #0B2028;
+}
+
+body,
+.group,
+.group .group,
+.region,
+.flash,
+fieldset,
+fieldset fieldset ul,
+form dl,
+textarea,
+#main .verbose legend,
+.verbose fieldset,
+.notice,
+ul.notes,
+input,
+textarea,
+table,
+th,
+td:hover,
+tr:hover,
+.symbol .question:hover,
+#modal,
+.ui-sortable li,
+.required .autocomplete,
+.autocomplete .notice,
+.system .intro,
+.comment_error,
+.kudos_error,
+div.dynamic,
+.dynamic form,
+#ui-datepicker-div,
+.ui-datepicker table,
+.annotation {
+  box-shadow: none;
+}
+
+.dashboard > .group {
+  border: none;
+}
+
+.dashboard .group .group {
+  border: 1px solid #176477 !important;
+}
+
+::selection {
+  background: #176477;
+  color: #071923;
+}
+
+#header fieldset {
+  background-image: url("https://raw.githubusercontent.com/beydoja/imagens-gifs-skins-ao3/refs/heads/main/261020B2-D50C-4505-B8E5-621C6F9A901C.gif") !important;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-color: #071923;
+}
