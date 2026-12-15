@@ -449,7 +449,7 @@ div.dynamic,
 
 #header h1.heading a::after {
   content: "💭" !important;
-  font-size: 35px !important;
+  font-size: 20px !important;
   color: #D9B0D9 !important;
   visibility: visible !important;
   display: inline-block !important;
